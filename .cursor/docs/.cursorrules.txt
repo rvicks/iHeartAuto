@@ -1,0 +1,6 @@
+ # --- Windsurf agent bootstrap ---
+ When you see @Windsurf, load .cursor/docs/Windsurf.txt into context.
+ # (Cursor will auto-pick up tools.json from the same folder)
+
++# --- CodeFarmer persona bootstrap ---
++When you see @CodeFarmer, load .cursor/docs/CodeFarmer.md into context.
